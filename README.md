@@ -1,4 +1,4 @@
-## Alperen Manas
+## Alperen
 
 Final-year Computer Engineering student in Türkiye, working on backend and AI systems.
 
