@@ -4,7 +4,7 @@ Final-year Computer Engineering student in Türkiye, working on backend and AI s
 
 I find bugs in widely used open-source software by checking it against a reference (the spec, the official test suite, or another implementation), then fix each one with a test that proves it.
 
-[Portfolio](https://alperenmanas.app) · [LinkedIn](https://www.linkedin.com/in/alperen-manas-a92aa2378/) · [Email](mailto:manasalperen@gmail.com)
+[Portfolio](https://alperenmanas.app) · [Email](mailto:manasalperen@gmail.com)
 
 &nbsp;
 
